@@ -25,8 +25,8 @@
     }
   },
   "dependencies": {
-    "@deepseek-ai/dsh-tools": "latest",
-    "@deepseek-ai/schemastery": "latest"
+    "@deepseek-ai/dsh-tools": "^0.0.1-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.1"
   },
   "engines": {
     "node": ">=20"
