@@ -1,5 +1,7 @@
 # DSH Git Workflow
 
+中文版本见 [README.zh-CN.md](./README.zh-CN.md).
+
 Git workflow tools for DeepSeek Harness agents.
 
 ## Install
